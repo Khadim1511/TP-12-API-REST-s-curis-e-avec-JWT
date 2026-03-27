@@ -1,0 +1,13 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/index.html
+/index.css
+/main.js
+/package.json
+/package-lock.json
+/node_modules/
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
